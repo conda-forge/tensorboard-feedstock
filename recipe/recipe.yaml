@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tensorboard
-  version: "2.21.0"
+  version: "2.22.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 source:
   # source distribution not available on PyPI; git luse wheel instead:
   url: https://pypi.org/packages/py3/t/tensorboard/tensorboard-${{ version }}-py3-none-any.whl
-  sha256: 7279316dcb6bd5bc391d623dea841531299cde1887310e8133bc34a996d32255
+  sha256: ae3fd7746625789a96376b9b64118d2746f5fefe608d09b87f1f0df9a0886f34
 
 build:
   number: 0
